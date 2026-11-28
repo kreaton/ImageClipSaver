@@ -77,7 +77,7 @@ public partial class MainWindow : Window
         if (_pendingPng != null)
         {
             var answer = MessageBox.Show(this, "The clip you are reviewing hasn't been saved. Save it before closing?",
-                "ImageClipSaver", MessageBoxButton.YesNoCancel, MessageBoxImage.Question);
+                "Image ClipSaver", MessageBoxButton.YesNoCancel, MessageBoxImage.Question);
             if (answer == MessageBoxResult.Cancel || (answer == MessageBoxResult.Yes && !SavePendingClip()))
             {
                 e.Cancel = true;
@@ -179,7 +179,7 @@ public partial class MainWindow : Window
 
             File.WriteAllBytes(path, png);
             _savedCount++;
-            Title = $"ImageClipSaver – {_savedCount} saved";
+            Title = $"Image ClipSaver – {_savedCount} saved";
             return path;
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or ArgumentException or NotSupportedException)
