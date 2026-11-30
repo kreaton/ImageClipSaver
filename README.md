@@ -21,7 +21,7 @@ ImageClipSaver watches the Windows clipboard. When an image arrives (from Win+Sh
 
 The installer isn't code-signed, so Windows may warn you about it. To continue, choose **More info → Run anyway**.
 
-To get a newer version later, click the **ⓘ** button (or press F1) and choose **Check for updates**. To remove the app, use **Settings → Apps → Installed apps** in Windows.
+The app checks for a newer version each time it starts, downloads it in the background and installs it when you close the app. To update right away, click the **ⓘ** button (or press F1) and choose **Check for updates**. To remove the app, use **Settings → Apps → Installed apps** in Windows.
 
 ## How to use it
 
