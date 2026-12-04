@@ -111,6 +111,10 @@ Every push to `main` runs [.github/workflows/release.yml](.github/workflows/rele
 - Interface icons from Segoe Fluent Icons, which ships with Windows.
 - Built with help from [Claude Code](https://claude.com/claude-code).
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each release. It is rebuilt from the commit history after every release (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
