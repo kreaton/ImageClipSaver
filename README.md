@@ -1,4 +1,4 @@
-# ImageClipSaver
+# Image ClipSaver
 
 [![Release](https://img.shields.io/github/v/release/kreaton/ImageClipSaver)](https://github.com/kreaton/ImageClipSaver/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -7,15 +7,15 @@
 ![WPF](https://img.shields.io/badge/UI-WPF-lightgrey)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/ImageClipSaver?style=flat&logo=github&color=yellow)](https://github.com/kreaton/ImageClipSaver/stargazers)
 
-⭐ If ImageClipSaver earns a place on your machine, [star it on GitHub](https://github.com/kreaton/ImageClipSaver) — it's free, made by one developer, and stars are how other people find it. I'd also be grateful if you <a href="https://www.buymeacoffee.com/phejndorf"><img src="https://img.shields.io/badge/buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black" alt="buy me a coffee ☕" align="top"></a> to show your appreciation.
+⭐ If Image ClipSaver earns a place on your machine, [star it on GitHub](https://github.com/kreaton/ImageClipSaver) — it's free, made by one developer, and stars are how other people find it. I'd also be grateful if you <a href="https://www.buymeacoffee.com/phejndorf"><img src="https://img.shields.io/badge/buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black" alt="buy me a coffee ☕" align="top"></a> to show your appreciation.
 
 ⬇️ **[Download the installer](https://github.com/kreaton/ImageClipSaver/releases/latest/download/ImageClipSaver-win-Setup.exe)** · [How to install](#install)
 
-![ImageClipSaver: every screenshot you take, saved as a file](images/banner.png)
+![Image ClipSaver: every screenshot you take, saved as a file](images/banner.png)
 
 **Take screenshots and have each one saved as a file automatically.**
 
-ImageClipSaver watches the Windows clipboard. When an image arrives (from Win+Shift+S, Print Screen, the Snipping Tool, "Copy image" in a browser, or any other app), it is saved as a PNG in a folder you choose. No pasting, no Save dialog.
+Image ClipSaver watches the Windows clipboard. When an image arrives (from Win+Shift+S, Print Screen, the Snipping Tool, "Copy image" in a browser, or any other app), it is saved as a PNG in a folder you choose. No pasting, no Save dialog.
 
 ## Install
 
@@ -128,7 +128,7 @@ This project is distributed under the terms of the [MIT License](LICENSE).
 <!-- notices:start -->
 ### Independent development
 
-ImageClipSaver is an independent, personal project developed by Per Hejndorf. It is not affiliated with, endorsed by or sponsored by Microsoft or any other rights holder. Product names and logos are trademarks of their respective owners and are used only to identify the services and tools the project works with.
+Image ClipSaver is an independent, personal project developed by Per Hejndorf. It is not affiliated with, endorsed by or sponsored by Microsoft or any other rights holder. Product names and logos are trademarks of their respective owners and are used only to identify the services and tools the project works with.
 
 ### Third-party notices and asset provenance
 
