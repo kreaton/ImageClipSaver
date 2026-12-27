@@ -80,7 +80,7 @@ internal static class ClipboardImage
     }
 
     /// <summary>CF_DIB is a BMP file without its 14-byte file header, so add one and decode it as a BMP.</summary>
-    private static BitmapSource? FromDib(byte[] dib)
+    internal static BitmapSource? FromDib(byte[] dib)
     {
         if (dib.Length < 40)
             return null;

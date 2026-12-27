@@ -3,4 +3,5 @@
     <File Path="README.md" />
   </Folder>
   <Project Path="ImageClipSaver/ImageClipSaver.csproj" />
+  <Project Path="ImageClipSaver.Tests/ImageClipSaver.Tests.csproj" />
 </Solution>
